@@ -1,0 +1,15 @@
+Easy Effects	com.github.wwmm.easyeffects	8.2.7	stable	system
+Spotify	com.spotify.Client	1.2.92.147.g5b8f9367	stable	system
+Blender	org.blender.Blender	5.2	stable	system
+Codecs	org.blender.Blender.Codecs		stable	system
+Calf	org.freedesktop.LinuxAudio.Plugins.Calf	0.90.9	25.08	system
+LSP	org.freedesktop.LinuxAudio.Plugins.LSP	1.2.33	25.08	system
+MDA	org.freedesktop.LinuxAudio.Plugins.MDA	1.2.12	25.08	system
+ZamPlugins	org.freedesktop.LinuxAudio.Plugins.ZamPlugins	4.5	25.08	system
+x42Plugins	org.freedesktop.LinuxAudio.Plugins.x42Plugins	2026.04.20	25.08	system
+Freedesktop Platform	org.freedesktop.Platform	freedesktop-sdk-25.08.14	25.08	system
+Mesa	org.freedesktop.Platform.GL.default	26.1.4	25.08	system
+Mesa (Extra)	org.freedesktop.Platform.GL.default	26.1.4	25.08-extra	system
+Codecs Extra Extension	org.freedesktop.Platform.codecs-extra		25.08-extra	system
+Breeze GTK theme	org.gtk.Gtk3theme.Breeze	6.7.2	3.22	system
+KDE Application Platform	org.kde.Platform		6.10	system

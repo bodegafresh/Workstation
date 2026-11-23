@@ -1,0 +1,112 @@
+[camera]
+ip = "auto"
+http_port = 8080
+interface = "auto"
+timeout_seconds = 5
+
+[stream]
+input_port = 8556
+output_port = 8557
+fps = 30
+encoder = "auto"
+bitrate = "6M"
+dual_output = false
+dual_output_port = 8559
+output_backend = "v4l2"
+v4l2_device = "/dev/video10"
+
+[horizontal]
+width = 1920
+height = 1080
+zoom = 1.5
+position = "center"
+offset_x = 0
+offset_y = 0
+
+[vertical]
+width = 1080
+height = 1920
+zoom = 1.0
+position = "center"
+offset_x = 0
+offset_y = 0
+
+[image]
+enabled = false
+contrast = 1.06
+brightness = -0.03
+saturation = 1.08
+sharpen = false
+unsharp = "5:5:0.5:5:5:0.0"
+
+[logging]
+level = "INFO"
+
+[presets.live]
+mode = "horizontal"
+width = 1920
+height = 1080
+zoom = 1.85
+position = "center"
+offset_x = 0
+offset_y = 40
+fps = 30
+bitrate = "8M"
+enhance = false
+
+[presets.meet]
+mode = "horizontal"
+width = 1280
+height = 720
+zoom = 1.65
+position = "center"
+offset_x = 0
+offset_y = 20
+fps = 30
+bitrate = "4M"
+enhance = false
+
+[presets.shorts]
+mode = "vertical"
+width = 1080
+height = 1920
+zoom = 1.15
+position = "center"
+offset_x = 0
+offset_y = 0
+fps = 30
+bitrate = "8M"
+enhance = false
+
+[presets.coding]
+mode = "horizontal"
+width = 1920
+height = 1080
+zoom = 2.0
+position = "center"
+offset_x = 0
+offset_y = 0
+fps = 30
+bitrate = "6M"
+enhance = false
+
+[tracking]
+enabled = false
+smoothing = 0.08
+deadzone_px = 35
+headroom_ratio = 0.28
+auto_zoom = true
+min_zoom = 1.4
+max_zoom = 2.1
+background_blur = false
+blur_strength = 21
+
+[background]
+mode = "none"
+source_path = ""
+blur_strength = 25
+feather_px = 3
+temporal_smoothing = 0.6
+seg_width = 384
+erode_px = 0
+mask_threshold = 0.45
