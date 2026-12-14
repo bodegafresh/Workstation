@@ -379,7 +379,7 @@ def main():
             else:
                 from .video import compute_crop
                 cw, ch, cx, cy = compute_crop(w, h, args.out_w, args.out_h, args.static_zoom, args.static_position, args.static_offset_x, args.static_offset_y)
-                from .tracking import Crop
+                from .tracking import CropBox as Crop
                 crop = Crop(x=cx, y=cy, w=cw, h=ch)
                 target = crop
             prev_crop = crop
